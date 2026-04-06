@@ -1,0 +1,84 @@
+/* ─── Forgot password & Reset password shared styles ────────────────────── */
+
+.fp-shell, .rp-shell {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: #0c0c0c; font-family: 'DM Sans', sans-serif; padding: 24px;
+  }
+  .fp-card, .rp-card {
+    width: 100%; max-width: 400px; background: #111;
+    border: 1px solid rgba(255,255,255,.07); border-radius: 16px; padding: 40px 36px;
+  }
+  .fp-logo, .rp-logo { display:flex; align-items:center; gap:8px; text-decoration:none; margin-bottom:40px; }
+  .fp-logo-mark, .rp-logo-mark { font-size:20px; color:#5cffa0; }
+  .fp-logo-text, .rp-logo-text { font-size:12px; font-weight:700; letter-spacing:.18em; color:#f0ede6; }
+  
+  .fp-heading, .rp-heading { margin-bottom:28px; }
+  .fp-heading h2, .rp-heading h2 { font-family:'Playfair Display',serif; font-size:26px; font-weight:700; color:#f0ede6; margin:0 0 6px; }
+  .fp-heading p, .rp-heading p { font-size:14px; color:rgba(240,237,230,.45); margin:0; }
+  
+  .fp-form, .rp-form { display:flex; flex-direction:column; gap:16px; }
+  .fp-field, .rp-field { display:flex; flex-direction:column; gap:7px; }
+  .fp-field label, .rp-field label { font-size:13px; font-weight:500; color:rgba(240,237,230,.65); }
+  .fp-field input, .rp-field input {
+    background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1);
+    border-radius:9px; padding:12px 14px; font-size:14px; color:#f0ede6;
+    font-family:'DM Sans',sans-serif; outline:none; width:100%; box-sizing:border-box;
+    transition:border-color .2s;
+  }
+  .fp-field input::placeholder, .rp-field input::placeholder { color:rgba(240,237,230,.25); }
+  .fp-field input:focus, .rp-field input:focus { border-color:rgba(92,255,160,.5); }
+  
+  .fp-error, .rp-error {
+    background:rgba(255,80,80,.08); border:1px solid rgba(255,80,80,.2);
+    border-radius:8px; padding:11px 13px; font-size:13px; color:#ff8080;
+  }
+  
+  .fp-btn, .rp-btn {
+    background:#5cffa0; color:#0c0c0c; border:none; border-radius:9px;
+    padding:13px; font-size:14px; font-weight:700; font-family:'DM Sans',sans-serif;
+    cursor:pointer; display:flex; align-items:center; justify-content:center;
+    height:46px; transition:opacity .2s;
+  }
+  .fp-btn:hover:not(:disabled), .rp-btn:hover:not(:disabled) { opacity:.88; }
+  .fp-btn:disabled, .rp-btn:disabled { opacity:.5; cursor:not-allowed; }
+  
+  .fp-spinner, .rp-spinner {
+    width:17px; height:17px; border:2px solid rgba(12,12,12,.3);
+    border-top-color:#0c0c0c; border-radius:50%;
+    animation:fpSpin .7s linear infinite; display:inline-block;
+  }
+  @keyframes fpSpin { to { transform:rotate(360deg); } }
+  
+  .fp-back-link, .rp-back-link {
+    display:block; text-align:center; margin-top:20px;
+    font-size:13px; color:rgba(240,237,230,.4); text-decoration:none; transition:color .2s;
+  }
+  .fp-back-link:hover, .rp-back-link:hover { color:#5cffa0; }
+  
+  /* Success state */
+  .fp-success { text-align:center; }
+  .fp-icon-ring {
+    width:64px; height:64px; border-radius:50%;
+    background:rgba(92,255,160,.1); border:1px solid rgba(92,255,160,.25);
+    display:flex; align-items:center; justify-content:center;
+    font-size:24px; margin:0 auto 24px;
+  }
+  .fp-success h2 { font-family:'Playfair Display',serif; font-size:24px; font-weight:700; color:#f0ede6; margin:0 0 10px; }
+  .fp-success p { font-size:14px; color:rgba(240,237,230,.5); line-height:1.6; margin:0 0 24px; }
+  .fp-success strong { color:#f0ede6; }
+  
+  /* Reset password extras */
+  .rp-strength { display:flex; align-items:center; gap:4px; }
+  .rp-bar { height:3px; flex:1; border-radius:2px; background:rgba(255,255,255,.1); transition:background .3s; }
+  .rp-bar.s1 { background:#E24B4A; }
+  .rp-bar.s2 { background:#EF9F27; }
+  .rp-bar.s3, .rp-bar.s4 { background:#5cffa0; }
+  .rp-strength-label { font-size:11px; color:rgba(240,237,230,.4); margin-left:4px; white-space:nowrap; }
+  
+  .rp-waiting { text-align:center; padding:20px 0; }
+  .rp-waiting p { font-size:14px; color:rgba(240,237,230,.4); }
+  .rp-spinner-lg {
+    width:32px; height:32px; border:2px solid rgba(92,255,160,.2);
+    border-top-color:#5cffa0; border-radius:50%;
+    animation:fpSpin .9s linear infinite; margin:20px auto 16px;
+  }

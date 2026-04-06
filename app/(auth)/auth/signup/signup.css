@@ -1,0 +1,94 @@
+/* ─── Signup page ────────────────────────────────────────────────────────── */
+.su-shell { display:flex; min-height:100vh; font-family:'DM Sans',sans-serif; background:#0c0c0c; }
+
+.su-brand { position:relative; flex:1; display:none; align-items:flex-end; padding:64px; background:#0c0c0c; overflow:hidden; }
+@media(min-width:1024px){ .su-brand { display:flex; } }
+.su-brand-content { position:relative; z-index:2; }
+.su-brand-tag { display:inline-block; font-size:11px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; color:#5cffa0; background:rgba(92,255,160,.08); border:1px solid rgba(92,255,160,.2); padding:6px 14px; border-radius:100px; margin-bottom:28px; }
+.su-brand-headline { font-family:'Playfair Display',serif; font-size:clamp(52px,5vw,80px); font-weight:700; line-height:1.05; color:#f0ede6; margin:0 0 24px; }
+.su-brand-headline em { font-style:italic; color:#5cffa0; }
+.su-brand-sub { font-size:16px; line-height:1.7; color:rgba(240,237,230,.55); margin:0 0 36px; max-width:380px; }
+.su-perks { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:14px; }
+.su-perks li { display:flex; align-items:center; gap:12px; font-size:14px; color:rgba(240,237,230,.65); }
+.su-perk-dot { width:6px; height:6px; border-radius:50%; background:#5cffa0; flex-shrink:0; }
+.su-orb { position:absolute; border-radius:50%; filter:blur(80px); pointer-events:none; }
+.su-orb-1 { width:400px; height:400px; background:rgba(92,255,160,.07); top:-80px; right:-100px; }
+.su-orb-2 { width:300px; height:300px; background:rgba(120,100,255,.06); bottom:100px; left:-60px; }
+.su-grid { position:absolute; inset:0; background-image:linear-gradient(rgba(240,237,230,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(240,237,230,.03) 1px,transparent 1px); background-size:48px 48px; pointer-events:none; }
+
+.su-panel { width:100%; max-width:520px; display:flex; align-items:flex-start; justify-content:center; padding:48px 40px; background:#111111; border-left:1px solid rgba(255,255,255,.06); overflow-y:auto; }
+@media(min-width:1024px){ .su-panel { width:520px; flex:none; } }
+.su-inner { width:100%; max-width:420px; padding:20px 0; }
+
+.su-logo { display:flex; align-items:center; gap:10px; text-decoration:none; margin-bottom:36px; }
+.su-logo-mark { font-size:22px; color:#5cffa0; line-height:1; }
+.su-logo-text { font-size:13px; font-weight:700; letter-spacing:.18em; color:#f0ede6; }
+
+/* Steps */
+.su-steps { display:flex; align-items:center; margin-bottom:36px; }
+.su-step-item { display:flex; align-items:center; gap:8px; }
+.su-step-dot { width:26px; height:26px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; font-weight:700; background:rgba(255,255,255,.06); color:rgba(240,237,230,.35); border:1px solid rgba(255,255,255,.08); transition:all .2s; }
+.su-step-item.active .su-step-dot { background:#5cffa0; color:#0c0c0c; border-color:#5cffa0; }
+.su-step-label { font-size:12px; color:rgba(240,237,230,.35); white-space:nowrap; }
+.su-step-item.active .su-step-label { color:rgba(240,237,230,.8); }
+.su-step-line { width:40px; height:1px; background:rgba(255,255,255,.1); margin:0 8px; }
+
+.su-heading { margin-bottom:28px; }
+.su-heading h2 { font-family:'Playfair Display',serif; font-size:28px; font-weight:700; color:#f0ede6; margin:0 0 6px; }
+.su-heading p { font-size:14px; color:rgba(240,237,230,.45); margin:0; }
+
+.su-form { display:flex; flex-direction:column; gap:18px; }
+.su-field { display:flex; flex-direction:column; gap:8px; }
+.su-field label { font-size:13px; font-weight:500; color:rgba(240,237,230,.7); }
+.su-field input { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1); border-radius:10px; padding:13px 16px; font-size:15px; color:#f0ede6; font-family:'DM Sans',sans-serif; transition:border-color .2s; outline:none; width:100%; box-sizing:border-box; }
+.su-field input::placeholder { color:rgba(240,237,230,.25); }
+.su-field input:focus { border-color:rgba(92,255,160,.5); background:rgba(92,255,160,.03); }
+
+/* Plan cards */
+.su-plan-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:16px; }
+.su-plan-card { position:relative; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1); border-radius:12px; padding:20px 16px; text-align:left; cursor:pointer; transition:border-color .2s,background .2s; font-family:'DM Sans',sans-serif; color:#f0ede6; }
+.su-plan-card.selected { border-color:#5cffa0; background:rgba(92,255,160,.05); }
+.su-plan-badge { display:inline-block; font-size:10px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; background:rgba(92,255,160,.15); color:#5cffa0; padding:3px 8px; border-radius:100px; margin-bottom:10px; }
+.su-plan-name { font-size:13px; color:rgba(240,237,230,.6); margin-bottom:6px; }
+.su-plan-price { display:flex; align-items:baseline; gap:3px; margin-bottom:8px; }
+.su-plan-amount { font-size:24px; font-weight:700; color:#f0ede6; letter-spacing:-.02em; }
+.su-plan-per { font-size:13px; color:rgba(240,237,230,.4); }
+.su-plan-desc { font-size:12px; color:rgba(240,237,230,.4); line-height:1.5; }
+.su-plan-check { position:absolute; top:12px; right:12px; width:20px; height:20px; border-radius:50%; background:#5cffa0; color:#0c0c0c; display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:700; opacity:0; transition:opacity .2s; }
+.su-plan-check.visible { opacity:1; }
+.su-plan-note { font-size:12px; color:rgba(240,237,230,.35); line-height:1.5; margin:0 0 20px; }
+
+/* Charity list */
+.su-charity-list { display:flex; flex-direction:column; gap:8px; margin-bottom:20px; }
+.su-charity-card { display:flex; align-items:center; justify-content:space-between; background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1); border-radius:10px; padding:14px 16px; cursor:pointer; transition:border-color .2s,background .2s; text-align:left; font-family:'DM Sans',sans-serif; }
+.su-charity-card.selected { border-color:#5cffa0; background:rgba(92,255,160,.04); }
+.su-charity-info { display:flex; align-items:center; gap:12px; }
+.su-charity-name { font-size:14px; font-weight:500; color:#f0ede6; }
+.su-charity-tag { font-size:11px; color:rgba(92,255,160,.8); background:rgba(92,255,160,.08); border:1px solid rgba(92,255,160,.15); padding:2px 8px; border-radius:100px; }
+.su-charity-check { width:20px; height:20px; border-radius:50%; background:#5cffa0; color:#0c0c0c; display:flex; align-items:center; justify-content:center; font-size:11px; font-weight:700; flex-shrink:0; opacity:0; transition:opacity .2s; }
+.su-charity-check.visible { opacity:1; }
+
+/* % slider */
+.su-pct-field { background:rgba(255,255,255,.03); border:1px solid rgba(255,255,255,.08); border-radius:10px; padding:16px; margin-bottom:20px; }
+.su-pct-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.su-pct-header label { font-size:13px; font-weight:500; color:rgba(240,237,230,.7); }
+.su-pct-value { font-size:18px; font-weight:700; color:#5cffa0; }
+.su-pct-slider { width:100%; accent-color:#5cffa0; cursor:pointer; display:block; }
+.su-pct-note { font-size:11px; color:rgba(240,237,230,.35); margin:8px 0 0; }
+
+/* Buttons */
+.su-btn-primary { background:#5cffa0; color:#0c0c0c; border:none; border-radius:10px; padding:14px; font-size:15px; font-weight:700; font-family:'DM Sans',sans-serif; cursor:pointer; transition:opacity .2s,transform .1s; flex:1; display:flex; align-items:center; justify-content:center; height:50px; }
+.su-btn-primary:hover:not(:disabled) { opacity:.88; }
+.su-btn-primary:active:not(:disabled) { transform:scale(.98); }
+.su-btn-primary:disabled { opacity:.5; cursor:not-allowed; }
+.su-btn-secondary { background:rgba(255,255,255,.06); color:rgba(240,237,230,.7); border:1px solid rgba(255,255,255,.1); border-radius:10px; padding:14px 20px; font-size:15px; font-weight:600; font-family:'DM Sans',sans-serif; cursor:pointer; transition:background .2s; height:50px; white-space:nowrap; }
+.su-btn-secondary:hover { background:rgba(255,255,255,.1); }
+.su-btn-row { display:flex; gap:10px; align-items:center; }
+
+.su-error { background:rgba(255,80,80,.08); border:1px solid rgba(255,80,80,.2); border-radius:8px; padding:12px 14px; font-size:13px; color:#ff8080; }
+.su-spinner { width:18px; height:18px; border:2px solid rgba(12,12,12,.3); border-top-color:#0c0c0c; border-radius:50%; animation:suSpin .7s linear infinite; display:inline-block; }
+@keyframes suSpin { to { transform:rotate(360deg); } }
+
+.su-switch { margin-top:24px; text-align:center; font-size:14px; color:rgba(240,237,230,.4); }
+.su-switch a { color:#5cffa0; text-decoration:none; font-weight:600; }
+.su-switch a:hover { text-decoration:underline; }

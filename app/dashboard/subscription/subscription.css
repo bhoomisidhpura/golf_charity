@@ -1,0 +1,131 @@
+/* ─── Subscription page ──────────────────────────────────────────────────── */
+
+.sub-page { animation: subFadeUp .35s ease both; }
+@keyframes subFadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.sub-header { margin-bottom: 28px; }
+.sub-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px; font-weight: 700;
+  color: #f0ede6; margin: 0 0 4px;
+}
+.sub-sub { font-size: 14px; color: rgba(240,237,230,.4); margin: 0; }
+
+/* Current plan card */
+.sub-current-card {
+  background: rgba(92,255,160,.04);
+  border: 1px solid rgba(92,255,160,.15);
+  border-radius: 12px;
+  padding: 22px 24px;
+  margin-bottom: 32px;
+}
+.sub-current-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.sub-current-label { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: rgba(92,255,160,.6); margin-bottom: 4px; }
+.sub-current-plan  { font-size: 18px; font-weight: 700; color: #f0ede6; }
+.sub-active-pill   { font-size: 11px; font-weight: 700; background: rgba(92,255,160,.12); color: #5cffa0; border: 1px solid rgba(92,255,160,.2); padding: 4px 12px; border-radius: 100px; }
+.sub-current-detail { font-size: 13px; color: rgba(240,237,230,.4); }
+
+/* Section label */
+.sub-section-label {
+  font-size: 11px; font-weight: 700; letter-spacing: .09em;
+  text-transform: uppercase; color: rgba(240,237,230,.3);
+  margin-bottom: 12px;
+}
+
+/* Plan cards */
+.sub-plans {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+@media (max-width: 600px) { .sub-plans { grid-template-columns: 1fr; } }
+
+.sub-plan-card {
+  background: #161616;
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color .15s;
+  font-family: 'DM Sans', sans-serif;
+  color: #f0ede6;
+}
+.sub-plan-card:hover    { border-color: rgba(255,255,255,.18); }
+.sub-plan-card.selected { border-color: rgba(92,255,160,.4); background: rgba(92,255,160,.04); }
+
+.sub-plan-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.sub-plan-name  { font-size: 14px; font-weight: 700; flex: 1; }
+.sub-plan-badge {
+  font-size: 10px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  background: rgba(239,159,39,.12); color: #EF9F27;
+  border: 1px solid rgba(239,159,39,.2); padding: 2px 7px; border-radius: 100px;
+}
+.sub-plan-check { font-size: 13px; color: #5cffa0; font-weight: 700; }
+.sub-plan-price { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: #f0ede6; margin-bottom: 6px; }
+.sub-plan-per   { font-size: 14px; color: rgba(240,237,230,.4); font-family: 'DM Sans', sans-serif; }
+.sub-plan-desc  { font-size: 12px; color: rgba(240,237,230,.4); }
+
+/* Error */
+.sub-error {
+  background: rgba(226,75,74,.08);
+  border: 1px solid rgba(226,75,74,.2);
+  color: #E24B4A;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+
+/* Pay button */
+.sub-pay-btn {
+  width: 100%;
+  background: #5cffa0;
+  color: #0c0c0c;
+  border: none;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: 'DM Sans', sans-serif;
+  cursor: pointer;
+  transition: opacity .2s;
+  margin-bottom: 10px;
+}
+.sub-pay-btn:hover    { opacity: .88; }
+.sub-pay-btn:disabled { opacity: .5; cursor: not-allowed; }
+
+.sub-secure-note { font-size: 12px; color: rgba(240,237,230,.3); text-align: center; margin: 0 0 36px; }
+
+/* Perks */
+.sub-perks { margin-top: 8px; }
+.sub-perks-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+@media (max-width: 600px) { .sub-perks-grid { grid-template-columns: 1fr; } }
+
+.sub-perk-card {
+  background: #161616;
+  border: 1px solid rgba(255,255,255,.06);
+  border-radius: 10px;
+  padding: 16px;
+}
+.sub-perk-icon  { font-size: 20px; margin-bottom: 8px; }
+.sub-perk-title { font-size: 13px; font-weight: 700; color: #f0ede6; margin-bottom: 4px; }
+.sub-perk-desc  { font-size: 12px; color: rgba(240,237,230,.4); line-height: 1.6; }

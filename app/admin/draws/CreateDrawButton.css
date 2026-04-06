@@ -1,0 +1,17 @@
+create-btn { background:#ff6b6b; color:#fff; border:none; border-radius:8px; padding:9px 18px; font-size:13px; font-weight:700; font-family:'DM Sans',sans-serif; cursor:pointer; }
+        .overlay { position:fixed; inset:0; background:rgba(0,0,0,.7); display:flex; align-items:center; justify-content:center; z-index:50; }
+        .modal { background:#161616; border:1px solid rgba(255,255,255,.1); border-radius:14px; padding:28px; width:100%; max-width:420px; }
+        .modal-title { font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:#f0ede6; margin-bottom:22px; }
+        .modal-form { display:flex; flex-direction:column; gap:16px; }
+        .field { display:flex; flex-direction:column; gap:7px; }
+        .field label { font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.07em; color:rgba(240,237,230,.45); }
+        .field input { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:8px; padding:11px 13px; font-size:14px; color:#f0ede6; font-family:'DM Sans',sans-serif; outline:none; width:100%; box-sizing:border-box; color-scheme:dark; }
+        .field input:focus { border-color:rgba(255,107,107,.4); }
+        .mode-row { display:flex; gap:8px; }
+        .mode-btn { flex:1; padding:9px; border-radius:8px; font-size:13px; font-weight:600; font-family:'DM Sans',sans-serif; cursor:pointer; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); color:rgba(240,237,230,.5); transition:all .15s; }
+        .mode-btn.active { background:rgba(255,107,107,.1); border-color:rgba(255,107,107,.3); color:#ff6b6b; }
+        .mode-desc { font-size:11px; color:rgba(240,237,230,.35); line-height:1.5; }
+        .modal-actions { display:flex; gap:10px; margin-top:4px; }
+        .cancel-btn { flex:1; background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); border-radius:8px; padding:11px; font-size:14px; color:rgba(240,237,230,.6); font-family:'DM Sans',sans-serif; cursor:pointer; }
+        .submit-btn { flex:2; background:#ff6b6b; color:#fff; border:none; border-radius:8px; padding:11px; font-size:14px; font-weight:700; font-family:'DM Sans',sans-serif; cursor:pointer; }
+        .submit-btn:disabled { opacity:.5; }

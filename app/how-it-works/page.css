@@ -1,0 +1,67 @@
+.page { background: #0c0c0c; min-height: 100vh; font-family: 'DM Sans', sans-serif; color: #f0ede6; }
+
+        /* Hero */
+        .hero { max-width: 1280px; margin: 0 auto; padding: 80px 80px 64px; }
+        .hero-tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #5cffa0; background: rgba(92,255,160,.07); border: 1px solid rgba(92,255,160,.2); padding: 6px 14px; border-radius: 100px; margin-bottom: 24px; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(40px, 6vw, 72px); font-weight: 700; line-height: 1.06; margin: 0 0 20px; color: #f0ede6; }
+        .hero h1 em { font-style: italic; color: #5cffa0; }
+        .hero-sub { font-size: 17px; line-height: 1.75; color: rgba(240,237,230,.55); max-width: 580px; margin: 0; }
+
+        /* Sections */
+        .section { padding: 64px 80px; max-width: 1280px; margin: 0 auto; }
+        .dark-section { background: #0f0f0f; max-width: 100%; padding: 64px 80px; }
+        .section-inner { max-width: 1280px; margin: 0 auto; }
+        .section-tag { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #5cffa0; margin-bottom: 14px; }
+        .section-h { font-family: 'Playfair Display', serif; font-size: clamp(28px, 4vw, 40px); font-weight: 700; color: #f0ede6; margin: 0 0 12px; }
+        .section-sub { font-size: 15px; color: rgba(240,237,230,.5); line-height: 1.7; margin: 0 0 36px; }
+
+        /* Steps */
+        .steps { display: flex; flex-direction: column; gap: 0; }
+        .step { display: flex; gap: 40px; padding: 40px 0; border-bottom: 1px solid rgba(255,255,255,.06); }
+        .step:last-child { border-bottom: none; }
+        .step-left { flex-shrink: 0; width: 56px; }
+        .step-num { font-family: 'Playfair Display', serif; font-size: 42px; font-weight: 700; color: rgba(92,255,160,.2); line-height: 1; }
+        .step-right { flex: 1; }
+        .step-title { font-size: 20px; font-weight: 700; color: #f0ede6; margin: 0 0 12px; font-family: 'DM Sans', sans-serif; }
+        .step-body { font-size: 15px; color: rgba(240,237,230,.55); line-height: 1.75; margin: 0 0 16px; }
+        .step-detail { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+        .step-detail li { font-size: 13px; color: rgba(240,237,230,.4); padding-left: 16px; position: relative; }
+        .step-detail li::before { content: '—'; position: absolute; left: 0; color: rgba(92,255,160,.4); }
+
+        /* Prize table */
+        .prize-table { display: flex; flex-direction: column; gap: 0; border: 1px solid rgba(255,255,255,.08); border-radius: 12px; overflow: hidden; margin-bottom: 20px; }
+        .prize-row { display: grid; grid-template-columns: 2fr 1fr 1fr 2fr; gap: 0; padding: 18px 24px; border-bottom: 1px solid rgba(255,255,255,.06); align-items: center; }
+        .prize-row:last-child { border-bottom: none; }
+        .prize-row:hover { background: rgba(255,255,255,.02); }
+        .prize-match { font-size: 14px; font-weight: 600; color: #f0ede6; }
+        .prize-tier  { font-size: 13px; font-weight: 600; }
+        .prize-pct   { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; }
+        .prize-note  { font-size: 12px; color: rgba(240,237,230,.35); }
+
+        .jackpot-note { display: flex; gap: 16px; align-items: flex-start; background: rgba(92,255,160,.05); border: 1px solid rgba(92,255,160,.15); border-radius: 10px; padding: 18px 20px; }
+        .jn-icon  { font-size: 20px; color: #5cffa0; flex-shrink: 0; margin-top: 2px; }
+        .jn-title { font-size: 14px; font-weight: 700; color: #5cffa0; margin-bottom: 5px; }
+        .jn-body  { font-size: 13px; color: rgba(240,237,230,.5); line-height: 1.65; }
+
+        /* FAQ */
+        .faq-list { display: flex; flex-direction: column; gap: 0; }
+        .faq-item { border-bottom: 1px solid rgba(255,255,255,.06); padding: 4px 0; }
+        .faq-q { font-size: 15px; font-weight: 600; color: #f0ede6; padding: 16px 0; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+        .faq-q::-webkit-details-marker { display: none; }
+        .faq-q::after { content: '+'; font-size: 18px; color: #5cffa0; flex-shrink: 0; transition: transform .2s; }
+        details[open] .faq-q::after { transform: rotate(45deg); }
+        .faq-a { font-size: 14px; color: rgba(240,237,230,.5); line-height: 1.75; padding: 0 0 18px; margin: 0; }
+
+        /* CTA */
+        .cta-section { background: rgba(92,255,160,.04); border-top: 1px solid rgba(92,255,160,.1); padding: 80px 48px; text-align: center; }
+        .cta-section h2 { font-family: 'Playfair Display', serif; font-size: clamp(28px, 4vw, 44px); font-weight: 700; color: #f0ede6; margin: 0 0 14px; }
+        .cta-section p  { font-size: 16px; color: rgba(240,237,230,.5); margin: 0 0 32px; }
+        .cta-btn { display: inline-block; background: #5cffa0; color: #0c0c0c; font-size: 15px; font-weight: 700; padding: 14px 32px; border-radius: 10px; text-decoration: none; font-family: 'DM Sans', sans-serif; transition: opacity .2s; }
+        .cta-btn:hover { opacity: .88; }
+
+        @media (max-width: 640px) {
+          .hero, .section { padding: 48px 20px; }
+          .step { flex-direction: column; gap: 16px; }
+          .prize-row { grid-template-columns: 1fr 1fr; gap: 8px; }
+          .prize-note { grid-column: 1 / -1; }
+        }

@@ -1,0 +1,80 @@
+.loading-shell {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:200px;
+  }
+  
+  .spinner {
+    width:32px;
+    height:32px;
+    border:2px solid rgba(92,255,160,.2);
+    border-top-color:#5cffa0;
+    border-radius:50%;
+    animation:spin .9s linear infinite;
+  }
+  
+  @keyframes spin {
+    to { transform:rotate(360deg); }
+  }
+  
+  /* MAIN */
+  .page {
+    animation:fadeUp .35s ease both;
+    max-width:600px;
+  }
+  
+  @keyframes fadeUp {
+    from { opacity:0; transform:translateY(12px); }
+    to { opacity:1; transform:none; }
+  }
+  
+  .page-header { margin-bottom:24px; }
+  
+  h1 {
+    font-family:'Playfair Display',serif;
+    font-size:28px;
+    font-weight:700;
+    color:#f0ede6;
+  }
+  
+  .sub-text {
+    font-size:13px;
+    color:rgba(240,237,230,.4);
+  }
+  
+  /* SUMMARY */
+  .win-summary {
+    display:flex;
+    justify-content:space-between;
+    background:#161616;
+    border:1px solid rgba(92,255,160,.2);
+    border-radius:12px;
+    padding:18px;
+  }
+  
+  .win-match {
+    font-size:16px;
+    font-weight:600;
+  }
+  
+  .win-prize {
+    color:#5cffa0;
+    font-size:28px;
+  }
+  
+  /* UPLOAD */
+  .upload-zone {
+    border:1px dashed #444;
+    padding:40px;
+    text-align:center;
+  }
+  
+  .preview-img {
+    max-width:100%;
+  }
+  
+  /* ACTIONS */
+  .submit-btn {
+    background:#5cffa0;
+  }
